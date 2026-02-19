@@ -21,7 +21,15 @@ public class Lecture1 {
     List<Person> people = MockData.getPeople();
     // 1. Find people aged less or equal 18
     // 2. Then change implementation to find first 10 people
+    List<Person> Ypeople =  Lists.newArrayList();
 
+    for(Person per : people ){
+      if(per.getAge()<=18){
+        Ypeople.add(per);
+
+      }
+    }
+    System.out.println(Ypeople);
   }
 
   @Test
